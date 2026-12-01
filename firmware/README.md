@@ -4,6 +4,8 @@ This option is for users who already have a compatible dual-earbud Airoha FOTA w
 
 **Exact tested profile:** `A5G_BY_G23_M05_ST_007_20260122_L`.
 
+`A5G_BY_G23_M05_ST_004_20250625_L` units can also take these files: they are the vendor's V007 update for that family plus the patch. See [../docs/V004.md](../docs/V004.md).
+
 Do not select a package based only on the AB1562AE chip name, an HR+ sales name or a short V7 label. Other profiles are not validated. Flashing an incompatible image can make the earbuds unusable; recovery is not guaranteed.
 
 ## Files
