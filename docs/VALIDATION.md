@@ -1,5 +1,11 @@
 # Validation
 
+## V004 hardware test — 1 December 2026
+
+One HR+ pair reporting `A5G_BY_G23_M05_ST_004_20250625_L` was updated from a Samsung Android phone with `apk/HRplus-iOS27-V004-V007-English.apk`. The installer reached **"Update successful. Earbuds restarted."** The owner then reported successful pairing, music in both earbuds, and working calls, microphone and ANC on an **iPhone 17 running iOS 27.0**.
+
+This is one owner's report on one pair. The earbuds now run the patched V007 firmware. Repeated reconnections and battery life were not separately validated. See [V004.md](V004.md) for why V004 receives the V007 image.
+
 ## Hardware test — 25 October 2026
 
 One HR+ pair reporting `A5G_BY_G23_M05_ST_007_20260122_L` was updated with the earlier test installer. The Airoha SDK reported transfer completion, restart, reconnection and **Status Succeed**. The owner then reported successful initial pairing and music in both earbuds on an **iPhone 17 running iOS 27.0**.
